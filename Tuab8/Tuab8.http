@@ -1,0 +1,6 @@
+@Tuab8_HostAddress = http://localhost:5199
+
+GET {{Tuab8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

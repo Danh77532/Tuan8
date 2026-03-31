@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ASM8_WinForms\\ASM8_WinForms.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Tuab8\\Tuab8.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
